@@ -18,6 +18,7 @@
     grid-template-columns: repeat(auto-fit, minmax(352px, 1fr));
     margin: 88px auto 0 auto;
     width: calc(100% - 48px);
+    max-width: 928px;
     gap: 16px;
   }
 }

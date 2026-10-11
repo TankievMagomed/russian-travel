@@ -1,0 +1,21 @@
+.place__paragraph {
+  padding: 0;
+  margin: 0;
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1.63;
+  font-weight: 400;
+}
+
+@media screen and (max-width: 1023px) {
+  .place__paragraph {
+    font-size: 16px;
+    line-height: 1.63;
+  }
+}
+@media screen and (max-width: 752px) {
+  .place__paragraph {
+    margin: 0 auto;
+    width: calc(100% - 32px);
+  }
+}
