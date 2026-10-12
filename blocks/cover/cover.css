@@ -1,3 +1,20 @@
-.cover{
-    
+.cover {
+  display: flex;
+  justify-content: center;
+  margin: 92px auto 0 auto;
+  max-width: 1184px;
+  width: calc(100% - 96px);
+}
+
+@media screen and (max-width: 1119px) {
+  .cover {
+    max-width: 1024px;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .cover {
+    margin: 66px auto 0 auto;
+  }
 }
