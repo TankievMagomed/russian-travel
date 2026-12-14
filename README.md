@@ -30,12 +30,7 @@
 
 Замер Lighthouse, декабрь 2026:
 
-| | Performance | Accessibility | Best Practices | SEO |
-|---|---|---|---|---|
-| Desktop | 100 | 100 | 96 | 100 |
-| Mobile | 96 | 100 | 96 | 100 |
-
-## Планы по доработке
-
-- Поэкспериментировать с анимациями при перестроении элементов.
-- Реализовать адаптивное изменение размеров шрифтов.
+| | Performance | Accessibility | Best Practices | SEO | Отчёт |
+|---|---|---|---|---|---|
+| Desktop | 100 | 100 | 100 | 100 | [открыть](https://googlechrome.github.io/lighthouse/viewer/?gist=ae0227259a57af3e8aff84f7dad8f4a5) |
+| Mobile | 95 | 100 | 100 | 100 | [открыть](https://googlechrome.github.io/lighthouse/viewer/?gist=f2eaf6cdd0912f32ea69371be580a382) |
